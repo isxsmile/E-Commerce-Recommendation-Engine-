@@ -1,0 +1,1255 @@
+[
+    {
+        "item_id": "item_1",
+        "title": "Dell Essential Wireless Earbuds",
+        "description": "High quality noise-cancelling wireless earbuds with 24h battery life. Featuring smart technology. Designed by Dell.",
+        "category": "Electronics",
+        "brand": "Dell",
+        "price": 134.27,
+        "metadata_tags": [
+            "smart",
+            "4k"
+        ]
+    },
+    {
+        "item_id": "item_2",
+        "title": "Logitech Essential 4K Monitor",
+        "description": "27 inch 4K UHD monitor with HDR support and thin bezels. Featuring wireless technology. Designed by Logitech.",
+        "category": "Electronics",
+        "brand": "Logitech",
+        "price": 137.77,
+        "metadata_tags": [
+            "wireless",
+            "portable"
+        ]
+    },
+    {
+        "item_id": "item_3",
+        "title": "Samsung Classic Gaming Mouse",
+        "description": "Ergonomic gaming mouse with customizable RGB lighting and 16000 DPI. Featuring portable technology. Designed by Samsung.",
+        "category": "Electronics",
+        "brand": "Samsung",
+        "price": 290.39,
+        "metadata_tags": [
+            "portable",
+            "gaming"
+        ]
+    },
+    {
+        "item_id": "item_4",
+        "title": "Sony Pro Smart Watch",
+        "description": "Fitness tracker with heart rate monitor, sleep tracking, and waterproof design. Featuring smart technology. Designed by Sony.",
+        "category": "Electronics",
+        "brand": "Sony",
+        "price": 140.05,
+        "metadata_tags": [
+            "smart",
+            "4k"
+        ]
+    },
+    {
+        "item_id": "item_5",
+        "title": "Dell Essential Mechanical Keyboard",
+        "description": "Tenkeyless mechanical keyboard with tactile switches and backlighting. Featuring gaming technology. Designed by Dell.",
+        "category": "Electronics",
+        "brand": "Dell",
+        "price": 105.98,
+        "metadata_tags": [
+            "gaming",
+            "4k"
+        ]
+    },
+    {
+        "item_id": "item_6",
+        "title": "Adidas Premium Running Shoes",
+        "description": "Lightweight athletic shoes designed for marathon running and daily jogs. Featuring cotton technology. Designed by Adidas.",
+        "category": "Clothing",
+        "brand": "Adidas",
+        "price": 67.99,
+        "metadata_tags": [
+            "cotton",
+            "athletic"
+        ]
+    },
+    {
+        "item_id": "item_7",
+        "title": "Adidas Essential Denim Jacket",
+        "description": "Classic vintage wash denim jacket with button closure. Featuring athletic technology. Designed by Adidas.",
+        "category": "Clothing",
+        "brand": "Adidas",
+        "price": 33.21,
+        "metadata_tags": [
+            "athletic",
+            "formal"
+        ]
+    },
+    {
+        "item_id": "item_8",
+        "title": "Levi's Ultra Cotton T-Shirt",
+        "description": "Breathable 100% cotton casual t-shirt for everyday wear. Featuring formal technology. Designed by Levi's.",
+        "category": "Clothing",
+        "brand": "Levi's",
+        "price": 183.16,
+        "metadata_tags": [
+            "formal",
+            "athletic",
+            "winter"
+        ]
+    },
+    {
+        "item_id": "item_9",
+        "title": "Zara Classic Winter Coat",
+        "description": "Insulated waterproof winter jacket with faux fur hood. Featuring athletic technology. Designed by Zara.",
+        "category": "Clothing",
+        "brand": "Zara",
+        "price": 271.14,
+        "metadata_tags": [
+            "athletic",
+            "casual",
+            "winter"
+        ]
+    },
+    {
+        "item_id": "item_10",
+        "title": "Nike Essential Yoga Pants",
+        "description": "High-waisted stretchy leggings perfect for yoga and workouts. Featuring summer technology. Designed by Nike.",
+        "category": "Clothing",
+        "brand": "Nike",
+        "price": 352.11,
+        "metadata_tags": [
+            "summer",
+            "winter",
+            "formal"
+        ]
+    },
+    {
+        "item_id": "item_11",
+        "title": "Philips Pro Coffee Maker",
+        "description": "Programmable drip coffee machine with 12-cup capacity and timer. Featuring cleaning technology. Designed by Philips.",
+        "category": "Home & Kitchen",
+        "brand": "Philips",
+        "price": 412.01,
+        "metadata_tags": [
+            "cleaning",
+            "furniture"
+        ]
+    },
+    {
+        "item_id": "item_12",
+        "title": "Philips Essential Robot Vacuum",
+        "description": "Smart robot vacuum cleaner with mapping technology and self-charging. Featuring appliances technology. Designed by Philips.",
+        "category": "Home & Kitchen",
+        "brand": "Philips",
+        "price": 85.21,
+        "metadata_tags": [
+            "appliances",
+            "cooking",
+            "cleaning"
+        ]
+    },
+    {
+        "item_id": "item_13",
+        "title": "Breville Classic Stand Mixer",
+        "description": "Heavy-duty stand mixer with 5-quart stainless steel bowl and attachments. Featuring appliances technology. Designed by Breville.",
+        "category": "Home & Kitchen",
+        "brand": "Breville",
+        "price": 138.55,
+        "metadata_tags": [
+            "appliances",
+            "furniture",
+            "cleaning"
+        ]
+    },
+    {
+        "item_id": "item_14",
+        "title": "Dyson Ultra Throw Blanket",
+        "description": "Soft fleece throw blanket perfect for cozy evenings on the couch. Featuring cleaning technology. Designed by Dyson.",
+        "category": "Home & Kitchen",
+        "brand": "Dyson",
+        "price": 120.98,
+        "metadata_tags": [
+            "cleaning",
+            "decor",
+            "furniture"
+        ]
+    },
+    {
+        "item_id": "item_15",
+        "title": "Philips Pro Air Purifier",
+        "description": "HEPA air purifier that removes 99.97% of dust, pollen, and smoke. Featuring cleaning technology. Designed by Philips.",
+        "category": "Home & Kitchen",
+        "brand": "Philips",
+        "price": 19.69,
+        "metadata_tags": [
+            "cleaning",
+            "decor"
+        ]
+    },
+    {
+        "item_id": "item_16",
+        "title": "Gatorade Pro Basketball",
+        "description": "Official size and weight indoor/outdoor basketball with deep channels. Featuring fitness technology. Designed by Gatorade.",
+        "category": "Sports",
+        "brand": "Gatorade",
+        "price": 20.87,
+        "metadata_tags": [
+            "fitness",
+            "equipment",
+            "outdoor"
+        ]
+    },
+    {
+        "item_id": "item_17",
+        "title": "Under Armour Ultra Yoga Mat",
+        "description": "Extra thick non-slip exercise mat with carrying strap. Featuring training technology. Designed by Under Armour.",
+        "category": "Sports",
+        "brand": "Under Armour",
+        "price": 465.77,
+        "metadata_tags": [
+            "training",
+            "fitness"
+        ]
+    },
+    {
+        "item_id": "item_18",
+        "title": "Under Armour Essential Dumbbell Set",
+        "description": "Adjustable weight dumbbell set for home strength training. Featuring fitness technology. Designed by Under Armour.",
+        "category": "Sports",
+        "brand": "Under Armour",
+        "price": 435.88,
+        "metadata_tags": [
+            "fitness",
+            "hydration"
+        ]
+    },
+    {
+        "item_id": "item_19",
+        "title": "Spalding Pro Tennis Racket",
+        "description": "Lightweight pre-strung tennis racket for beginners to intermediate players. Featuring outdoor technology. Designed by Spalding.",
+        "category": "Sports",
+        "brand": "Spalding",
+        "price": 294.05,
+        "metadata_tags": [
+            "outdoor",
+            "fitness"
+        ]
+    },
+    {
+        "item_id": "item_20",
+        "title": "Everlast Ultra Water Bottle",
+        "description": "Insulated stainless steel water bottle that keeps drinks cold for 24 hours. Featuring equipment technology. Designed by Everlast.",
+        "category": "Sports",
+        "brand": "Everlast",
+        "price": 297.66,
+        "metadata_tags": [
+            "equipment",
+            "fitness"
+        ]
+    },
+    {
+        "item_id": "item_21",
+        "title": "Sony Essential Wireless Earbuds",
+        "description": "High quality noise-cancelling wireless earbuds with 24h battery life. Featuring smart technology. Designed by Sony.",
+        "category": "Electronics",
+        "brand": "Sony",
+        "price": 325.08,
+        "metadata_tags": [
+            "smart",
+            "portable",
+            "wireless"
+        ]
+    },
+    {
+        "item_id": "item_22",
+        "title": "Samsung Pro 4K Monitor",
+        "description": "27 inch 4K UHD monitor with HDR support and thin bezels. Featuring 4k technology. Designed by Samsung.",
+        "category": "Electronics",
+        "brand": "Samsung",
+        "price": 116.11,
+        "metadata_tags": [
+            "4k",
+            "smart",
+            "gaming"
+        ]
+    },
+    {
+        "item_id": "item_23",
+        "title": "Dell Classic Gaming Mouse",
+        "description": "Ergonomic gaming mouse with customizable RGB lighting and 16000 DPI. Featuring 4k technology. Designed by Dell.",
+        "category": "Electronics",
+        "brand": "Dell",
+        "price": 372.77,
+        "metadata_tags": [
+            "4k",
+            "smart"
+        ]
+    },
+    {
+        "item_id": "item_24",
+        "title": "Sony Essential Smart Watch",
+        "description": "Fitness tracker with heart rate monitor, sleep tracking, and waterproof design. Featuring noise-cancelling technology. Designed by Sony.",
+        "category": "Electronics",
+        "brand": "Sony",
+        "price": 184.65,
+        "metadata_tags": [
+            "noise-cancelling",
+            "smart"
+        ]
+    },
+    {
+        "item_id": "item_25",
+        "title": "Samsung Classic Mechanical Keyboard",
+        "description": "Tenkeyless mechanical keyboard with tactile switches and backlighting. Featuring gaming technology. Designed by Samsung.",
+        "category": "Electronics",
+        "brand": "Samsung",
+        "price": 252.26,
+        "metadata_tags": [
+            "gaming",
+            "smart",
+            "wireless"
+        ]
+    },
+    {
+        "item_id": "item_26",
+        "title": "Levi's Essential Running Shoes",
+        "description": "Lightweight athletic shoes designed for marathon running and daily jogs. Featuring cotton technology. Designed by Levi's.",
+        "category": "Clothing",
+        "brand": "Levi's",
+        "price": 48.94,
+        "metadata_tags": [
+            "cotton",
+            "formal"
+        ]
+    },
+    {
+        "item_id": "item_27",
+        "title": "H&M Classic Denim Jacket",
+        "description": "Classic vintage wash denim jacket with button closure. Featuring casual technology. Designed by H&M.",
+        "category": "Clothing",
+        "brand": "H&M",
+        "price": 89.98,
+        "metadata_tags": [
+            "casual",
+            "athletic",
+            "winter"
+        ]
+    },
+    {
+        "item_id": "item_28",
+        "title": "Adidas Pro Cotton T-Shirt",
+        "description": "Breathable 100% cotton casual t-shirt for everyday wear. Featuring summer technology. Designed by Adidas.",
+        "category": "Clothing",
+        "brand": "Adidas",
+        "price": 162.47,
+        "metadata_tags": [
+            "summer",
+            "formal"
+        ]
+    },
+    {
+        "item_id": "item_29",
+        "title": "Adidas Premium Winter Coat",
+        "description": "Insulated waterproof winter jacket with faux fur hood. Featuring formal technology. Designed by Adidas.",
+        "category": "Clothing",
+        "brand": "Adidas",
+        "price": 274.29,
+        "metadata_tags": [
+            "formal",
+            "summer",
+            "cotton"
+        ]
+    },
+    {
+        "item_id": "item_30",
+        "title": "Zara Pro Yoga Pants",
+        "description": "High-waisted stretchy leggings perfect for yoga and workouts. Featuring athletic technology. Designed by Zara.",
+        "category": "Clothing",
+        "brand": "Zara",
+        "price": 432.09,
+        "metadata_tags": [
+            "athletic",
+            "summer",
+            "winter"
+        ]
+    },
+    {
+        "item_id": "item_31",
+        "title": "Breville Classic Coffee Maker",
+        "description": "Programmable drip coffee machine with 12-cup capacity and timer. Featuring furniture technology. Designed by Breville.",
+        "category": "Home & Kitchen",
+        "brand": "Breville",
+        "price": 347.7,
+        "metadata_tags": [
+            "furniture",
+            "cooking"
+        ]
+    },
+    {
+        "item_id": "item_32",
+        "title": "KitchenAid Pro Robot Vacuum",
+        "description": "Smart robot vacuum cleaner with mapping technology and self-charging. Featuring furniture technology. Designed by KitchenAid.",
+        "category": "Home & Kitchen",
+        "brand": "KitchenAid",
+        "price": 253.25,
+        "metadata_tags": [
+            "furniture",
+            "cooking"
+        ]
+    },
+    {
+        "item_id": "item_33",
+        "title": "KitchenAid Pro Stand Mixer",
+        "description": "Heavy-duty stand mixer with 5-quart stainless steel bowl and attachments. Featuring appliances technology. Designed by KitchenAid.",
+        "category": "Home & Kitchen",
+        "brand": "KitchenAid",
+        "price": 316.36,
+        "metadata_tags": [
+            "appliances",
+            "cleaning"
+        ]
+    },
+    {
+        "item_id": "item_34",
+        "title": "Philips Classic Throw Blanket",
+        "description": "Soft fleece throw blanket perfect for cozy evenings on the couch. Featuring cleaning technology. Designed by Philips.",
+        "category": "Home & Kitchen",
+        "brand": "Philips",
+        "price": 236.17,
+        "metadata_tags": [
+            "cleaning",
+            "decor",
+            "appliances"
+        ]
+    },
+    {
+        "item_id": "item_35",
+        "title": "KitchenAid Essential Air Purifier",
+        "description": "HEPA air purifier that removes 99.97% of dust, pollen, and smoke. Featuring cleaning technology. Designed by KitchenAid.",
+        "category": "Home & Kitchen",
+        "brand": "KitchenAid",
+        "price": 336.8,
+        "metadata_tags": [
+            "cleaning",
+            "appliances",
+            "furniture"
+        ]
+    },
+    {
+        "item_id": "item_36",
+        "title": "Spalding Premium Basketball",
+        "description": "Official size and weight indoor/outdoor basketball with deep channels. Featuring outdoor technology. Designed by Spalding.",
+        "category": "Sports",
+        "brand": "Spalding",
+        "price": 94.02,
+        "metadata_tags": [
+            "outdoor",
+            "training"
+        ]
+    },
+    {
+        "item_id": "item_37",
+        "title": "Wilson Classic Yoga Mat",
+        "description": "Extra thick non-slip exercise mat with carrying strap. Featuring training technology. Designed by Wilson.",
+        "category": "Sports",
+        "brand": "Wilson",
+        "price": 469.21,
+        "metadata_tags": [
+            "training",
+            "outdoor"
+        ]
+    },
+    {
+        "item_id": "item_38",
+        "title": "Wilson Premium Dumbbell Set",
+        "description": "Adjustable weight dumbbell set for home strength training. Featuring fitness technology. Designed by Wilson.",
+        "category": "Sports",
+        "brand": "Wilson",
+        "price": 163.32,
+        "metadata_tags": [
+            "fitness",
+            "outdoor",
+            "equipment"
+        ]
+    },
+    {
+        "item_id": "item_39",
+        "title": "Wilson Pro Tennis Racket",
+        "description": "Lightweight pre-strung tennis racket for beginners to intermediate players. Featuring equipment technology. Designed by Wilson.",
+        "category": "Sports",
+        "brand": "Wilson",
+        "price": 400.73,
+        "metadata_tags": [
+            "equipment",
+            "fitness"
+        ]
+    },
+    {
+        "item_id": "item_40",
+        "title": "Spalding Classic Water Bottle",
+        "description": "Insulated stainless steel water bottle that keeps drinks cold for 24 hours. Featuring outdoor technology. Designed by Spalding.",
+        "category": "Sports",
+        "brand": "Spalding",
+        "price": 403.36,
+        "metadata_tags": [
+            "outdoor",
+            "training",
+            "hydration"
+        ]
+    },
+    {
+        "item_id": "item_41",
+        "title": "Apple Premium Wireless Earbuds",
+        "description": "High quality noise-cancelling wireless earbuds with 24h battery life. Featuring portable technology. Designed by Apple.",
+        "category": "Electronics",
+        "brand": "Apple",
+        "price": 108.38,
+        "metadata_tags": [
+            "portable",
+            "4k",
+            "smart"
+        ]
+    },
+    {
+        "item_id": "item_42",
+        "title": "Dell Classic 4K Monitor",
+        "description": "27 inch 4K UHD monitor with HDR support and thin bezels. Featuring wireless technology. Designed by Dell.",
+        "category": "Electronics",
+        "brand": "Dell",
+        "price": 435.94,
+        "metadata_tags": [
+            "wireless",
+            "noise-cancelling"
+        ]
+    },
+    {
+        "item_id": "item_43",
+        "title": "Sony Ultra Gaming Mouse",
+        "description": "Ergonomic gaming mouse with customizable RGB lighting and 16000 DPI. Featuring portable technology. Designed by Sony.",
+        "category": "Electronics",
+        "brand": "Sony",
+        "price": 88.36,
+        "metadata_tags": [
+            "portable",
+            "wireless"
+        ]
+    },
+    {
+        "item_id": "item_44",
+        "title": "Apple Classic Smart Watch",
+        "description": "Fitness tracker with heart rate monitor, sleep tracking, and waterproof design. Featuring smart technology. Designed by Apple.",
+        "category": "Electronics",
+        "brand": "Apple",
+        "price": 495.37,
+        "metadata_tags": [
+            "smart",
+            "noise-cancelling",
+            "gaming"
+        ]
+    },
+    {
+        "item_id": "item_45",
+        "title": "Logitech Classic Mechanical Keyboard",
+        "description": "Tenkeyless mechanical keyboard with tactile switches and backlighting. Featuring portable technology. Designed by Logitech.",
+        "category": "Electronics",
+        "brand": "Logitech",
+        "price": 99.47,
+        "metadata_tags": [
+            "portable",
+            "noise-cancelling"
+        ]
+    },
+    {
+        "item_id": "item_46",
+        "title": "Zara Pro Running Shoes",
+        "description": "Lightweight athletic shoes designed for marathon running and daily jogs. Featuring cotton technology. Designed by Zara.",
+        "category": "Clothing",
+        "brand": "Zara",
+        "price": 334.67,
+        "metadata_tags": [
+            "cotton",
+            "winter",
+            "casual"
+        ]
+    },
+    {
+        "item_id": "item_47",
+        "title": "Zara Pro Denim Jacket",
+        "description": "Classic vintage wash denim jacket with button closure. Featuring casual technology. Designed by Zara.",
+        "category": "Clothing",
+        "brand": "Zara",
+        "price": 186.58,
+        "metadata_tags": [
+            "casual",
+            "summer",
+            "winter"
+        ]
+    },
+    {
+        "item_id": "item_48",
+        "title": "Levi's Classic Cotton T-Shirt",
+        "description": "Breathable 100% cotton casual t-shirt for everyday wear. Featuring athletic technology. Designed by Levi's.",
+        "category": "Clothing",
+        "brand": "Levi's",
+        "price": 277.11,
+        "metadata_tags": [
+            "athletic",
+            "casual",
+            "summer"
+        ]
+    },
+    {
+        "item_id": "item_49",
+        "title": "Zara Essential Winter Coat",
+        "description": "Insulated waterproof winter jacket with faux fur hood. Featuring casual technology. Designed by Zara.",
+        "category": "Clothing",
+        "brand": "Zara",
+        "price": 265.52,
+        "metadata_tags": [
+            "casual",
+            "athletic"
+        ]
+    },
+    {
+        "item_id": "item_50",
+        "title": "H&M Classic Yoga Pants",
+        "description": "High-waisted stretchy leggings perfect for yoga and workouts. Featuring cotton technology. Designed by H&M.",
+        "category": "Clothing",
+        "brand": "H&M",
+        "price": 369.9,
+        "metadata_tags": [
+            "cotton",
+            "formal",
+            "winter"
+        ]
+    },
+    {
+        "item_id": "item_51",
+        "title": "IKEA Pro Coffee Maker",
+        "description": "Programmable drip coffee machine with 12-cup capacity and timer. Featuring cleaning technology. Designed by IKEA.",
+        "category": "Home & Kitchen",
+        "brand": "IKEA",
+        "price": 408.59,
+        "metadata_tags": [
+            "cleaning",
+            "furniture",
+            "decor"
+        ]
+    },
+    {
+        "item_id": "item_52",
+        "title": "Philips Premium Robot Vacuum",
+        "description": "Smart robot vacuum cleaner with mapping technology and self-charging. Featuring appliances technology. Designed by Philips.",
+        "category": "Home & Kitchen",
+        "brand": "Philips",
+        "price": 339.93,
+        "metadata_tags": [
+            "appliances",
+            "cleaning"
+        ]
+    },
+    {
+        "item_id": "item_53",
+        "title": "Philips Pro Stand Mixer",
+        "description": "Heavy-duty stand mixer with 5-quart stainless steel bowl and attachments. Featuring cleaning technology. Designed by Philips.",
+        "category": "Home & Kitchen",
+        "brand": "Philips",
+        "price": 102.75,
+        "metadata_tags": [
+            "cleaning",
+            "furniture",
+            "cooking"
+        ]
+    },
+    {
+        "item_id": "item_54",
+        "title": "Breville Essential Throw Blanket",
+        "description": "Soft fleece throw blanket perfect for cozy evenings on the couch. Featuring furniture technology. Designed by Breville.",
+        "category": "Home & Kitchen",
+        "brand": "Breville",
+        "price": 232.02,
+        "metadata_tags": [
+            "furniture",
+            "cleaning",
+            "decor"
+        ]
+    },
+    {
+        "item_id": "item_55",
+        "title": "IKEA Classic Air Purifier",
+        "description": "HEPA air purifier that removes 99.97% of dust, pollen, and smoke. Featuring appliances technology. Designed by IKEA.",
+        "category": "Home & Kitchen",
+        "brand": "IKEA",
+        "price": 350.57,
+        "metadata_tags": [
+            "appliances",
+            "decor",
+            "cooking"
+        ]
+    },
+    {
+        "item_id": "item_56",
+        "title": "Everlast Pro Basketball",
+        "description": "Official size and weight indoor/outdoor basketball with deep channels. Featuring equipment technology. Designed by Everlast.",
+        "category": "Sports",
+        "brand": "Everlast",
+        "price": 297.88,
+        "metadata_tags": [
+            "equipment",
+            "training"
+        ]
+    },
+    {
+        "item_id": "item_57",
+        "title": "Under Armour Pro Yoga Mat",
+        "description": "Extra thick non-slip exercise mat with carrying strap. Featuring equipment technology. Designed by Under Armour.",
+        "category": "Sports",
+        "brand": "Under Armour",
+        "price": 452.3,
+        "metadata_tags": [
+            "equipment",
+            "outdoor",
+            "fitness"
+        ]
+    },
+    {
+        "item_id": "item_58",
+        "title": "Under Armour Ultra Dumbbell Set",
+        "description": "Adjustable weight dumbbell set for home strength training. Featuring outdoor technology. Designed by Under Armour.",
+        "category": "Sports",
+        "brand": "Under Armour",
+        "price": 121.0,
+        "metadata_tags": [
+            "outdoor",
+            "fitness"
+        ]
+    },
+    {
+        "item_id": "item_59",
+        "title": "Wilson Premium Tennis Racket",
+        "description": "Lightweight pre-strung tennis racket for beginners to intermediate players. Featuring training technology. Designed by Wilson.",
+        "category": "Sports",
+        "brand": "Wilson",
+        "price": 476.98,
+        "metadata_tags": [
+            "training",
+            "outdoor"
+        ]
+    },
+    {
+        "item_id": "item_60",
+        "title": "Wilson Classic Water Bottle",
+        "description": "Insulated stainless steel water bottle that keeps drinks cold for 24 hours. Featuring training technology. Designed by Wilson.",
+        "category": "Sports",
+        "brand": "Wilson",
+        "price": 437.78,
+        "metadata_tags": [
+            "training",
+            "hydration",
+            "fitness"
+        ]
+    },
+    {
+        "item_id": "item_61",
+        "title": "Samsung Ultra Wireless Earbuds",
+        "description": "High quality noise-cancelling wireless earbuds with 24h battery life. Featuring gaming technology. Designed by Samsung.",
+        "category": "Electronics",
+        "brand": "Samsung",
+        "price": 398.02,
+        "metadata_tags": [
+            "gaming",
+            "portable",
+            "4k"
+        ]
+    },
+    {
+        "item_id": "item_62",
+        "title": "Dell Classic 4K Monitor",
+        "description": "27 inch 4K UHD monitor with HDR support and thin bezels. Featuring smart technology. Designed by Dell.",
+        "category": "Electronics",
+        "brand": "Dell",
+        "price": 450.72,
+        "metadata_tags": [
+            "smart",
+            "portable",
+            "4k"
+        ]
+    },
+    {
+        "item_id": "item_63",
+        "title": "Sony Essential Gaming Mouse",
+        "description": "Ergonomic gaming mouse with customizable RGB lighting and 16000 DPI. Featuring smart technology. Designed by Sony.",
+        "category": "Electronics",
+        "brand": "Sony",
+        "price": 243.96,
+        "metadata_tags": [
+            "smart",
+            "noise-cancelling",
+            "wireless"
+        ]
+    },
+    {
+        "item_id": "item_64",
+        "title": "Samsung Essential Smart Watch",
+        "description": "Fitness tracker with heart rate monitor, sleep tracking, and waterproof design. Featuring portable technology. Designed by Samsung.",
+        "category": "Electronics",
+        "brand": "Samsung",
+        "price": 415.58,
+        "metadata_tags": [
+            "portable",
+            "noise-cancelling",
+            "4k"
+        ]
+    },
+    {
+        "item_id": "item_65",
+        "title": "Samsung Classic Mechanical Keyboard",
+        "description": "Tenkeyless mechanical keyboard with tactile switches and backlighting. Featuring 4k technology. Designed by Samsung.",
+        "category": "Electronics",
+        "brand": "Samsung",
+        "price": 266.36,
+        "metadata_tags": [
+            "4k",
+            "portable"
+        ]
+    },
+    {
+        "item_id": "item_66",
+        "title": "Adidas Premium Running Shoes",
+        "description": "Lightweight athletic shoes designed for marathon running and daily jogs. Featuring summer technology. Designed by Adidas.",
+        "category": "Clothing",
+        "brand": "Adidas",
+        "price": 279.35,
+        "metadata_tags": [
+            "summer",
+            "athletic",
+            "winter"
+        ]
+    },
+    {
+        "item_id": "item_67",
+        "title": "Levi's Pro Denim Jacket",
+        "description": "Classic vintage wash denim jacket with button closure. Featuring cotton technology. Designed by Levi's.",
+        "category": "Clothing",
+        "brand": "Levi's",
+        "price": 456.38,
+        "metadata_tags": [
+            "cotton",
+            "casual",
+            "summer"
+        ]
+    },
+    {
+        "item_id": "item_68",
+        "title": "Zara Essential Cotton T-Shirt",
+        "description": "Breathable 100% cotton casual t-shirt for everyday wear. Featuring cotton technology. Designed by Zara.",
+        "category": "Clothing",
+        "brand": "Zara",
+        "price": 29.83,
+        "metadata_tags": [
+            "cotton",
+            "formal",
+            "athletic"
+        ]
+    },
+    {
+        "item_id": "item_69",
+        "title": "Levi's Classic Winter Coat",
+        "description": "Insulated waterproof winter jacket with faux fur hood. Featuring casual technology. Designed by Levi's.",
+        "category": "Clothing",
+        "brand": "Levi's",
+        "price": 396.81,
+        "metadata_tags": [
+            "casual",
+            "summer",
+            "athletic"
+        ]
+    },
+    {
+        "item_id": "item_70",
+        "title": "Adidas Pro Yoga Pants",
+        "description": "High-waisted stretchy leggings perfect for yoga and workouts. Featuring formal technology. Designed by Adidas.",
+        "category": "Clothing",
+        "brand": "Adidas",
+        "price": 126.44,
+        "metadata_tags": [
+            "formal",
+            "cotton"
+        ]
+    },
+    {
+        "item_id": "item_71",
+        "title": "Breville Premium Coffee Maker",
+        "description": "Programmable drip coffee machine with 12-cup capacity and timer. Featuring cooking technology. Designed by Breville.",
+        "category": "Home & Kitchen",
+        "brand": "Breville",
+        "price": 309.14,
+        "metadata_tags": [
+            "cooking",
+            "appliances"
+        ]
+    },
+    {
+        "item_id": "item_72",
+        "title": "Dyson Pro Robot Vacuum",
+        "description": "Smart robot vacuum cleaner with mapping technology and self-charging. Featuring cleaning technology. Designed by Dyson.",
+        "category": "Home & Kitchen",
+        "brand": "Dyson",
+        "price": 340.27,
+        "metadata_tags": [
+            "cleaning",
+            "decor",
+            "cooking"
+        ]
+    },
+    {
+        "item_id": "item_73",
+        "title": "Dyson Pro Stand Mixer",
+        "description": "Heavy-duty stand mixer with 5-quart stainless steel bowl and attachments. Featuring furniture technology. Designed by Dyson.",
+        "category": "Home & Kitchen",
+        "brand": "Dyson",
+        "price": 251.69,
+        "metadata_tags": [
+            "furniture",
+            "appliances"
+        ]
+    },
+    {
+        "item_id": "item_74",
+        "title": "Breville Essential Throw Blanket",
+        "description": "Soft fleece throw blanket perfect for cozy evenings on the couch. Featuring cleaning technology. Designed by Breville.",
+        "category": "Home & Kitchen",
+        "brand": "Breville",
+        "price": 39.81,
+        "metadata_tags": [
+            "cleaning",
+            "cooking",
+            "appliances"
+        ]
+    },
+    {
+        "item_id": "item_75",
+        "title": "KitchenAid Classic Air Purifier",
+        "description": "HEPA air purifier that removes 99.97% of dust, pollen, and smoke. Featuring cleaning technology. Designed by KitchenAid.",
+        "category": "Home & Kitchen",
+        "brand": "KitchenAid",
+        "price": 486.51,
+        "metadata_tags": [
+            "cleaning",
+            "cooking"
+        ]
+    },
+    {
+        "item_id": "item_76",
+        "title": "Wilson Pro Basketball",
+        "description": "Official size and weight indoor/outdoor basketball with deep channels. Featuring training technology. Designed by Wilson.",
+        "category": "Sports",
+        "brand": "Wilson",
+        "price": 408.18,
+        "metadata_tags": [
+            "training",
+            "outdoor",
+            "equipment"
+        ]
+    },
+    {
+        "item_id": "item_77",
+        "title": "Gatorade Pro Yoga Mat",
+        "description": "Extra thick non-slip exercise mat with carrying strap. Featuring hydration technology. Designed by Gatorade.",
+        "category": "Sports",
+        "brand": "Gatorade",
+        "price": 92.55,
+        "metadata_tags": [
+            "hydration",
+            "outdoor"
+        ]
+    },
+    {
+        "item_id": "item_78",
+        "title": "Gatorade Essential Dumbbell Set",
+        "description": "Adjustable weight dumbbell set for home strength training. Featuring equipment technology. Designed by Gatorade.",
+        "category": "Sports",
+        "brand": "Gatorade",
+        "price": 121.32,
+        "metadata_tags": [
+            "equipment",
+            "hydration",
+            "outdoor"
+        ]
+    },
+    {
+        "item_id": "item_79",
+        "title": "Gatorade Classic Tennis Racket",
+        "description": "Lightweight pre-strung tennis racket for beginners to intermediate players. Featuring fitness technology. Designed by Gatorade.",
+        "category": "Sports",
+        "brand": "Gatorade",
+        "price": 143.87,
+        "metadata_tags": [
+            "fitness",
+            "equipment"
+        ]
+    },
+    {
+        "item_id": "item_80",
+        "title": "Under Armour Classic Water Bottle",
+        "description": "Insulated stainless steel water bottle that keeps drinks cold for 24 hours. Featuring equipment technology. Designed by Under Armour.",
+        "category": "Sports",
+        "brand": "Under Armour",
+        "price": 291.36,
+        "metadata_tags": [
+            "equipment",
+            "hydration",
+            "fitness"
+        ]
+    },
+    {
+        "item_id": "item_81",
+        "title": "Sony Pro Wireless Earbuds",
+        "description": "High quality noise-cancelling wireless earbuds with 24h battery life. Featuring portable technology. Designed by Sony.",
+        "category": "Electronics",
+        "brand": "Sony",
+        "price": 199.96,
+        "metadata_tags": [
+            "portable",
+            "smart"
+        ]
+    },
+    {
+        "item_id": "item_82",
+        "title": "Dell Classic 4K Monitor",
+        "description": "27 inch 4K UHD monitor with HDR support and thin bezels. Featuring 4k technology. Designed by Dell.",
+        "category": "Electronics",
+        "brand": "Dell",
+        "price": 220.11,
+        "metadata_tags": [
+            "4k",
+            "gaming",
+            "noise-cancelling"
+        ]
+    },
+    {
+        "item_id": "item_83",
+        "title": "Sony Premium Gaming Mouse",
+        "description": "Ergonomic gaming mouse with customizable RGB lighting and 16000 DPI. Featuring portable technology. Designed by Sony.",
+        "category": "Electronics",
+        "brand": "Sony",
+        "price": 25.86,
+        "metadata_tags": [
+            "portable",
+            "wireless",
+            "smart"
+        ]
+    },
+    {
+        "item_id": "item_84",
+        "title": "Sony Ultra Smart Watch",
+        "description": "Fitness tracker with heart rate monitor, sleep tracking, and waterproof design. Featuring gaming technology. Designed by Sony.",
+        "category": "Electronics",
+        "brand": "Sony",
+        "price": 162.81,
+        "metadata_tags": [
+            "gaming",
+            "smart",
+            "portable"
+        ]
+    },
+    {
+        "item_id": "item_85",
+        "title": "Apple Essential Mechanical Keyboard",
+        "description": "Tenkeyless mechanical keyboard with tactile switches and backlighting. Featuring noise-cancelling technology. Designed by Apple.",
+        "category": "Electronics",
+        "brand": "Apple",
+        "price": 376.37,
+        "metadata_tags": [
+            "noise-cancelling",
+            "gaming"
+        ]
+    },
+    {
+        "item_id": "item_86",
+        "title": "Zara Classic Running Shoes",
+        "description": "Lightweight athletic shoes designed for marathon running and daily jogs. Featuring cotton technology. Designed by Zara.",
+        "category": "Clothing",
+        "brand": "Zara",
+        "price": 308.88,
+        "metadata_tags": [
+            "cotton",
+            "summer",
+            "casual"
+        ]
+    },
+    {
+        "item_id": "item_87",
+        "title": "Adidas Pro Denim Jacket",
+        "description": "Classic vintage wash denim jacket with button closure. Featuring casual technology. Designed by Adidas.",
+        "category": "Clothing",
+        "brand": "Adidas",
+        "price": 346.7,
+        "metadata_tags": [
+            "casual",
+            "athletic",
+            "formal"
+        ]
+    },
+    {
+        "item_id": "item_88",
+        "title": "H&M Ultra Cotton T-Shirt",
+        "description": "Breathable 100% cotton casual t-shirt for everyday wear. Featuring formal technology. Designed by H&M.",
+        "category": "Clothing",
+        "brand": "H&M",
+        "price": 374.84,
+        "metadata_tags": [
+            "formal",
+            "casual"
+        ]
+    },
+    {
+        "item_id": "item_89",
+        "title": "Adidas Classic Winter Coat",
+        "description": "Insulated waterproof winter jacket with faux fur hood. Featuring winter technology. Designed by Adidas.",
+        "category": "Clothing",
+        "brand": "Adidas",
+        "price": 301.2,
+        "metadata_tags": [
+            "winter",
+            "athletic"
+        ]
+    },
+    {
+        "item_id": "item_90",
+        "title": "Nike Essential Yoga Pants",
+        "description": "High-waisted stretchy leggings perfect for yoga and workouts. Featuring summer technology. Designed by Nike.",
+        "category": "Clothing",
+        "brand": "Nike",
+        "price": 342.23,
+        "metadata_tags": [
+            "summer",
+            "winter",
+            "formal"
+        ]
+    },
+    {
+        "item_id": "item_91",
+        "title": "IKEA Essential Coffee Maker",
+        "description": "Programmable drip coffee machine with 12-cup capacity and timer. Featuring appliances technology. Designed by IKEA.",
+        "category": "Home & Kitchen",
+        "brand": "IKEA",
+        "price": 318.1,
+        "metadata_tags": [
+            "appliances",
+            "decor",
+            "cleaning"
+        ]
+    },
+    {
+        "item_id": "item_92",
+        "title": "KitchenAid Ultra Robot Vacuum",
+        "description": "Smart robot vacuum cleaner with mapping technology and self-charging. Featuring furniture technology. Designed by KitchenAid.",
+        "category": "Home & Kitchen",
+        "brand": "KitchenAid",
+        "price": 187.43,
+        "metadata_tags": [
+            "furniture",
+            "cleaning"
+        ]
+    },
+    {
+        "item_id": "item_93",
+        "title": "KitchenAid Classic Stand Mixer",
+        "description": "Heavy-duty stand mixer with 5-quart stainless steel bowl and attachments. Featuring decor technology. Designed by KitchenAid.",
+        "category": "Home & Kitchen",
+        "brand": "KitchenAid",
+        "price": 161.59,
+        "metadata_tags": [
+            "decor",
+            "cooking",
+            "appliances"
+        ]
+    },
+    {
+        "item_id": "item_94",
+        "title": "Dyson Pro Throw Blanket",
+        "description": "Soft fleece throw blanket perfect for cozy evenings on the couch. Featuring cooking technology. Designed by Dyson.",
+        "category": "Home & Kitchen",
+        "brand": "Dyson",
+        "price": 10.56,
+        "metadata_tags": [
+            "cooking",
+            "decor",
+            "furniture"
+        ]
+    },
+    {
+        "item_id": "item_95",
+        "title": "Breville Premium Air Purifier",
+        "description": "HEPA air purifier that removes 99.97% of dust, pollen, and smoke. Featuring appliances technology. Designed by Breville.",
+        "category": "Home & Kitchen",
+        "brand": "Breville",
+        "price": 119.02,
+        "metadata_tags": [
+            "appliances",
+            "decor"
+        ]
+    },
+    {
+        "item_id": "item_96",
+        "title": "Wilson Ultra Basketball",
+        "description": "Official size and weight indoor/outdoor basketball with deep channels. Featuring outdoor technology. Designed by Wilson.",
+        "category": "Sports",
+        "brand": "Wilson",
+        "price": 61.2,
+        "metadata_tags": [
+            "outdoor",
+            "fitness"
+        ]
+    },
+    {
+        "item_id": "item_97",
+        "title": "Spalding Pro Yoga Mat",
+        "description": "Extra thick non-slip exercise mat with carrying strap. Featuring equipment technology. Designed by Spalding.",
+        "category": "Sports",
+        "brand": "Spalding",
+        "price": 481.24,
+        "metadata_tags": [
+            "equipment",
+            "hydration",
+            "outdoor"
+        ]
+    },
+    {
+        "item_id": "item_98",
+        "title": "Gatorade Ultra Dumbbell Set",
+        "description": "Adjustable weight dumbbell set for home strength training. Featuring hydration technology. Designed by Gatorade.",
+        "category": "Sports",
+        "brand": "Gatorade",
+        "price": 254.7,
+        "metadata_tags": [
+            "hydration",
+            "fitness",
+            "training"
+        ]
+    },
+    {
+        "item_id": "item_99",
+        "title": "Under Armour Premium Tennis Racket",
+        "description": "Lightweight pre-strung tennis racket for beginners to intermediate players. Featuring training technology. Designed by Under Armour.",
+        "category": "Sports",
+        "brand": "Under Armour",
+        "price": 216.52,
+        "metadata_tags": [
+            "training",
+            "hydration"
+        ]
+    },
+    {
+        "item_id": "item_100",
+        "title": "Everlast Classic Water Bottle",
+        "description": "Insulated stainless steel water bottle that keeps drinks cold for 24 hours. Featuring fitness technology. Designed by Everlast.",
+        "category": "Sports",
+        "brand": "Everlast",
+        "price": 232.98,
+        "metadata_tags": [
+            "fitness",
+            "hydration"
+        ]
+    }
+]

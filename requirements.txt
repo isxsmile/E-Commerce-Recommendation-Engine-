@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sentence-transformers
+scikit-learn
+chromadb
+pandas
+numpy
+pydantic
+pydantic-settings
+sqlalchemy
+bcrypt
+passlib
+pyjwt
+python-jose[cryptography]
+python-multipart
